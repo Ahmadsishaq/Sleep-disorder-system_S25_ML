@@ -9,7 +9,7 @@ Project Objectives:
 •	To make an simple screen where anyone can type in their daily numbers and get a quick first idea of their risk.
 
 Proposed Methodology
-1. Data Collection: We will use health data that anyone can access (like the *Sleep Health and Lifestyle Dataset* from Kaggle).
+1. Data Collection: We will use health data that anyone can access (like the Sleep Health and Lifestyle Dataset from Kaggle).
 
 2. Data Preprocessing: We will fill in gaps, turn text categories into numbers (Gender, Occupation, BMI Category) and scale the number-based features.
 
